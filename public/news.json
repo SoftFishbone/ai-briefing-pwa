@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-11-29T06:40:34.490Z",
+  "updatedAt": "2026-11-30T07:22:28.372Z",
   "items": [
+    {
+      "id": "TechCrunch AI-rtc27x",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin. 这篇内容重点围绕“From smart contact lenses to smart bandages, tech is getting closer to the human body”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    },
+    {
+      "id": "TechCrunch AI--s2bv69",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates. 这篇内容重点围绕“Whatever you do with AI, don’t use it to secretly record your dates”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+    },
+    {
+      "id": "TechCrunch AI--pdvj2z",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-29T15:36:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round. 这篇内容重点围绕“Rocket, an Indian rival to Lovable and Replit, is shutting down”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    },
     {
       "id": "TechCrunch AI-v902zx",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -298,49 +340,6 @@
         "Agent"
       ],
       "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/"
-    },
-    {
-      "id": "MIT Technology Review--7h152i",
-      "title": "The Download: AI swamping open records, and firefighting for permafrost",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-11-25T13:10:00.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is straining America’s open records systems AI has intensified investors’ interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered “signals” that help businesses sell to governments.",
-      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
-      "keywords": [
-        "行业观察"
-      ],
-      "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/"
-    },
-    {
-      "id": "TechCrunch AI-goelz3",
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25T13:00:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances. 这篇内容重点围绕“The questions Jensen Huang and Nvidia will still have to answer about Megaspeed”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/"
-    },
-    {
-      "id": "Hugging Face-1x9geb",
-      "title": "An Indic Voice Agent with CUGA",
-      "source": "Hugging Face",
-      "publishedAt": "2026-11-25T10:22:09.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“An Indic Voice Agent with CUGA”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "开源",
-        "Agent"
-      ],
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
     }
   ]
 }
