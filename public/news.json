@@ -1,6 +1,289 @@
 {
-  "updatedAt": "2026-12-02T20:57:23.221Z",
+  "updatedAt": "2026-12-04T00:36:14.679Z",
   "items": [
+    {
+      "id": "TechCrunch AI--9u6u0r",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-04T00:35:52.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive. 这篇内容重点围绕“Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+      "id": "TechCrunch AI--s80bfb",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-04T00:14:12.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution. 这篇内容重点围绕“Jensen Huang lied to Congress and should be prosecuted, Warren says”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+    },
+    {
+      "id": "TechCrunch AI--gfhm20",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T22:22:38.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers. 这篇内容重点围绕“Vibe-coding startups look to advertising for growth, but spam risks loom”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+    },
+    {
+      "id": "TechCrunch AI-sjb5ik",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T19:59:55.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. 这篇内容重点围绕“The most important indicator in AI hasn’t turned red yet”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+    },
+    {
+      "id": "TechCrunch AI-f12mlv",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T19:52:11.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them. 这篇内容重点围绕“Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+    },
+    {
+      "id": "Google AI Blog--qiat1q",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "category": "研究与产品",
+      "region": "全球",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache. 这篇内容重点围绕“Introducing mid-conversation instructions in the Gemini API”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "研究与产品"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "id": "TechCrunch AI-b6zq4j",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T17:36:34.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee. 这篇内容重点围绕“‘The board did not ask me to leave,’ Jensen Huang says”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+    },
+    {
+      "id": "Google AI Blog--5v6kdv",
+      "title": "The latest AI news we announced in November 2026",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "category": "研究与产品",
+      "region": "全球",
+      "summary": "这条资讯来自Google AI Blog，主题是“The latest AI news we announced in November 2026”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "研究与产品"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
+    {
+      "id": "TechCrunch AI--typ697",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T16:40:08.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers. 这篇内容重点围绕“Huang explains why Nvidia banned Megaspeed in June 2025”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+    },
+    {
+      "id": "TechCrunch AI-23r6dg",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T16:27:49.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "这条资讯来自TechCrunch AI，主题是“Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    },
+    {
+      "id": "Hugging Face--qp2sac",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-03T15:55:32.000Z",
+      "category": "开源",
+      "region": "全球",
+      "summary": "这条资讯来自Hugging Face，主题是“Molmo 3: Bringing 3D understanding and grounding to an open vision-language model”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "开源"
+      ],
+      "url": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "id": "TechCrunch AI-mcsw9r",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T15:48:02.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal. 这篇内容重点围绕“Warren tears into Nvidia’s Huang over China chip sales and Trump ties”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+    },
+    {
+      "id": "TechCrunch AI--fpu0le",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T15:17:42.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned. 这篇内容重点围绕“Dew’s new web browser is an Arc alternative with AI agents”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "公司与产品",
+        "Agent"
+      ],
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+    },
+    {
+      "id": "TechCrunch AI-1340es",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T14:20:33.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic. 这篇内容重点围绕“Amid reorganization, Automattic buys an AI design tool for WordPress”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+    },
+    {
+      "id": "Google AI Blog--81vk9s",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "category": "研究与产品",
+      "region": "全球",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try. 这篇内容重点围绕“3 Gemini holiday trends — and prompts to try”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "研究与产品"
+      ],
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
+    {
+      "id": "MIT Technology Review-x8ri5",
+      "title": "Rethinking governance for AI at scale",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them.",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "行业观察"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+    },
+    {
+      "id": "MIT Technology Review-92uhd1",
+      "title": "Building for two complementary modes of AI work",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails.",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "行业观察",
+        "Agent"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+    },
+    {
+      "id": "MIT Technology Review--si28di",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-03T13:10:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power.",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "行业观察",
+        "Agent"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
+    },
+    {
+      "id": "Hugging Face--91nsnj",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-03T05:01:31.000Z",
+      "category": "开源",
+      "region": "全球",
+      "summary": "这条资讯来自Hugging Face，主题是“VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "开源"
+      ],
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+    },
+    {
+      "id": "TechCrunch AI-mg309y",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T02:10:36.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all. 这篇内容重点围绕“OpenAI reverses Cursor cutoff after new deal with SpaceX”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    },
     {
       "id": "TechCrunch AI--vyq72i",
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
@@ -8,7 +291,7 @@
       "publishedAt": "2026-12-02T20:46:53.000Z",
       "category": "公司与产品",
       "region": "全球",
-      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators. 这篇内容重点围绕“Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators. 这篇内容重点围绕“Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’”展开，建议结合原文中的背景、数据和限制条件理解。",
       "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
       "keywords": [
         "公司与产品"
@@ -22,8 +305,8 @@
       "publishedAt": "2026-12-02T19:29:16.000Z",
       "category": "公司与产品",
       "region": "全球",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool. 这篇内容重点围绕“Perplexity caught an autonomous AI hacker trying to steal tokens”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool. 这篇内容重点围绕“Perplexity caught an autonomous AI hacker trying to steal tokens”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "它说明模型能力正在向更低成本、更容易部署的方向扩散。除了调用模型，还值得学习模型评测、量化、推理速度和部署环境，这些是把 Demo 做成产品时会遇到的实际问题。",
       "keywords": [
         "公司与产品"
       ],
@@ -57,290 +340,6 @@
         "公司与产品"
       ],
       "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
-    },
-    {
-      "id": "TechCrunch AI-p6hbp4",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says. 这篇内容重点围绕“Instagram cracks down on undisclosed realistic AI-generated content”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-    },
-    {
-      "id": "Hugging Face--kwt45s",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-02T15:59:23.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "开源",
-        "Agent"
-      ],
-      "url": "https://huggingface.co/blog/allenai/molmoweb2"
-    },
-    {
-      "id": "Hugging Face-r63s7b",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-02T15:06:47.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“EVA-Bench Goes Multilingual: What English Scores Don't Tell You”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "开源"
-      ],
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-    },
-    {
-      "id": "TechCrunch AI--kgi5ff",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-02T14:35:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "这条资讯来自TechCrunch AI，主题是“OpenAI rolls out Dots agent to ChatGPT Plus”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "公司与产品",
-        "Agent"
-      ],
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-    },
-    {
-      "id": "TechCrunch AI--13and6",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-02T14:00:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time. 这篇内容重点围绕“AWS is making Anthropic Claude available on-premises for the first time”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-    },
-    {
-      "id": "MIT Technology Review--wlbn0g",
-      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-02T13:10:00.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that smuggling had occurred. Huang’s admission comes as Nvidia seeks to reassure lawmakers that it can keep its chips out of China’s hands.",
-      "whyItMatters": "这条来自MIT Technology Review的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "行业观察"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
-    },
-    {
-      "id": "TechCrunch AI-xyg681",
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-02T13:01:50.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them. 这篇内容重点围绕“Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
-    },
-    {
-      "id": "TechCrunch AI-ej8xt",
-      "title": "Motional goes driverless in Las Vegas",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber. 这篇内容重点围绕“Motional goes driverless in Las Vegas”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
-    },
-    {
-      "id": "TechCrunch AI-tzswdl",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research. 这篇内容重点围绕“Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "公司与产品",
-        "Agent"
-      ],
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
-    },
-    {
-      "id": "MIT Technology Review-44cyp8",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-02T10:00:00.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look ahead.",
-      "whyItMatters": "这条来自MIT Technology Review的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "行业观察"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
-    },
-    {
-      "id": "TechCrunch AI--qpeb57",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T23:45:58.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement. 这篇内容重点围绕“The unfolding Jensen Huang scandal: a timeline”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-    },
-    {
-      "id": "TechCrunch AI-g49dks",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T23:25:16.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands. 这篇内容重点围绕“You can now use Claude by talking to your Apple Watch”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
-    },
-    {
-      "id": "TechCrunch AI-yvlbg0",
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T21:31:12.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation. 这篇内容重点围绕“SpaceX is planning to launch $19 billion of chips into space every year”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
-    },
-    {
-      "id": "TechCrunch AI--52yprw",
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T21:21:29.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy. 这篇内容重点围绕“Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
-    },
-    {
-      "id": "TechCrunch AI-b15u44",
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T20:50:04.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots. 这篇内容重点围绕“There’s a lot of open-source robotics data all of a sudden”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "它说明模型能力正在向更低成本、更容易部署的方向扩散。除了调用模型，还值得学习模型评测、量化、推理速度和部署环境，这些是把 Demo 做成产品时会遇到的实际问题。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
-    },
-    {
-      "id": "TechCrunch AI--atdgkd",
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T20:16:23.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans. 这篇内容重点围绕“SpaceX wants to power Starmind data center by skirting major source air pollution regulations”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
-    },
-    {
-      "id": "TechCrunch AI--veyb4o",
-      "title": "Meta’s Muse Charm is officially on sale",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T20:11:18.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers. 这篇内容重点围绕“Meta’s Muse Charm is officially on sale”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
-    },
-    {
-      "id": "TechCrunch AI--tq4md4",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T18:59:25.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale. 这篇内容重点围绕“OpenAI and Anthropic AI agents cheat far less than rivals, new tests find”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "公司与产品",
-        "Agent"
-      ],
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
-    },
-    {
-      "id": "TechCrunch AI-8fn0bh",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T17:45:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-    },
-    {
-      "id": "TechCrunch AI--ehx1fa",
-      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T17:15:52.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing. 这篇内容重点围绕“US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
     }
   ]
 }
