@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-06T06:47:44.154Z",
+  "updatedAt": "2026-12-07T07:18:55.376Z",
   "items": [
+    {
+      "id": "TechCrunch AI--jnfiaz",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit. 这篇内容重点围绕“Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+      "id": "TechCrunch AI--x4cve4",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "这条资讯来自TechCrunch AI，主题是“SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+    },
+    {
+      "id": "TechCrunch AI--td4mo2",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-06T20:29:22.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia. 这篇内容重点围绕“Attorney General Todd Blanche doesn’t think Nvidia committed any crimes”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    {
+      "id": "TechCrunch AI-c69kff",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.” 这篇内容重点围绕“Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
     {
       "id": "TechCrunch AI-5rfhjg",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -281,62 +337,6 @@
         "研究与产品"
       ],
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-    },
-    {
-      "id": "TechCrunch AI-b6zq4j",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-03T17:36:34.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee. 这篇内容重点围绕“‘The board did not ask me to leave,’ Jensen Huang says”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
-    },
-    {
-      "id": "Google AI Blog--5v6kdv",
-      "title": "The latest AI news we announced in November 2026",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "category": "研究与产品",
-      "region": "全球",
-      "summary": "这条资讯来自Google AI Blog，主题是“The latest AI news we announced in November 2026”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "研究与产品"
-      ],
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
-    },
-    {
-      "id": "TechCrunch AI--typ697",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-03T16:40:08.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers. 这篇内容重点围绕“Huang explains why Nvidia banned Megaspeed in June 2025”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
-    },
-    {
-      "id": "TechCrunch AI-23r6dg",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-03T16:27:49.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "这条资讯来自TechCrunch AI，主题是“Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
     }
   ]
 }
