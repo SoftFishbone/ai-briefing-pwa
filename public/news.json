@@ -1,6 +1,91 @@
 {
-  "updatedAt": "2026-12-11T14:26:30.500Z",
+  "updatedAt": "2026-12-12T14:17:37.292Z",
   "items": [
+    {
+      "id": "TechCrunch AI-cyneh4",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers. 这篇内容重点围绕“Zoox co-founder’s newest project is a shape-shifting delivery robot”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    },
+    {
+      "id": "TechCrunch AI--nk4oce",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T20:57:05.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    },
+    {
+      "id": "MIT Technology Review--jikjyg",
+      "title": "Why dim software factories are the way forward",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-11T18:23:07.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset.",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "行业观察",
+        "Agent"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+    },
+    {
+      "id": "TechCrunch AI--d7ozhv",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T16:10:27.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power. 这篇内容重点围绕“SpaceX-inspired heat pump startup raises $320M to cool data centers”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    },
+    {
+      "id": "TechCrunch AI--rabmxo",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T16:05:06.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers. 这篇内容重点围绕“Sex, drugs, and security clearances: The trouble with nationalizing AI”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+    },
+    {
+      "id": "TechCrunch AI-8zp5ko",
+      "title": "Jensen Huang had another bad day in Congress",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T15:59:27.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+    },
     {
       "id": "MIT Technology Review-tsp2lt",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
@@ -51,7 +136,7 @@
       "publishedAt": "2026-12-11T00:55:42.000Z",
       "category": "公司与产品",
       "region": "全球",
-      "summary": "Jensen Huang received a hero's welcome on Nov. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
       "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
       "keywords": [
         "公司与产品"
@@ -254,92 +339,6 @@
         "开源"
       ],
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-    },
-    {
-      "id": "TechCrunch AI--7lrm7d",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T14:58:02.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic. 这篇内容重点围绕“Nscale’s Anthropic data center on hold as Nvidia’s austerity bites”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-    },
-    {
-      "id": "MIT Technology Review--15rrk7",
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-10T13:10:00.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict, in extreme detail, exactly how AI might develop.",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "行业观察",
-        "Agent"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
-    },
-    {
-      "id": "TechCrunch AI--wetpe5",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises. 这篇内容重点围绕“Palantir alums hit $1.35B valuation betting on what AI coding tools miss”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
-    },
-    {
-      "id": "MIT Technology Review-e0jpoh",
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-10T11:00:00.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be able to close a lot of these stations before drivers of gas cars are truly inconvenienced.",
-      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
-      "keywords": [
-        "行业观察"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
-    },
-    {
-      "id": "MIT Technology Review-44cyp8",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-10T10:00:00.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look ahead.",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "行业观察",
-        "Agent"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
-    },
-    {
-      "id": "Hugging Face-cy939g",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-10T09:18:08.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "开源"
-      ],
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2"
     }
   ]
 }
