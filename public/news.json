@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-12T14:17:37.292Z",
+  "updatedAt": "2026-12-13T12:41:18.201Z",
   "items": [
+    {
+      "id": "TechCrunch AI-lwxf62",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China. 这篇内容重点围绕“Google may have paused its work with data labeling startup Mercor”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    },
+    {
+      "id": "TechCrunch AI-xgv96y",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety. 这篇内容重点围绕“Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "id": "TechCrunch AI--89025g",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "这条资讯来自TechCrunch AI，主题是“OpenAI reportedly sees major revenue slowdown”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
     {
       "id": "TechCrunch AI-cyneh4",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -297,48 +339,6 @@
         "研究与产品"
       ],
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
-    },
-    {
-      "id": "TechCrunch AI--pmjbm",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk. 这篇内容重点围绕“Muse now integrates with Adobe, HubSpot, and more business platforms”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
-    },
-    {
-      "id": "TechCrunch AI--du2j25",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T15:20:13.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice. 这篇内容重点围绕“Sunflower’s AI email app is designed to make your inbox a calmer place”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
-    },
-    {
-      "id": "Hugging Face--y3efhh",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-10T15:05:52.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“Training the next Olmo with Google Cloud TPUs”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "开源"
-      ],
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
     }
   ]
 }
