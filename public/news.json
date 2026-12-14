@@ -1,6 +1,91 @@
 {
-  "updatedAt": "2026-12-13T12:41:18.201Z",
+  "updatedAt": "2026-12-14T13:21:54.801Z",
   "items": [
+    {
+      "id": "MIT Technology Review--o5ra8j",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-14T13:10:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is betting pharma will try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing.",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "行业观察"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
+    },
+    {
+      "id": "MIT Technology Review-ulrazq",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors in various specialties to learn how they make decisions, like how they weigh a treatment’s effectiveness against its side effects. They use those answers to train AI models designed to respond just as each individual doctor would.",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "行业观察",
+        "Agent"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+    },
+    {
+      "id": "TechCrunch AI-2gxkv9",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products. 这篇内容重点围绕“In 2027, Apple could launch smart glasses and so many iPhones”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    },
+    {
+      "id": "TechCrunch AI-u37",
+      "title": "Claude users’ biggest request is AI safety",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company. 这篇内容重点围绕“Claude users’ biggest request is AI safety”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
+    {
+      "id": "TechCrunch AI-byg2y9",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements. 这篇内容重点围绕“There’s more to the AI viking slop that’s circulating the internet”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    },
+    {
+      "id": "TechCrunch AI-1ykfza",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks. 这篇内容重点围绕“Researchers found that video games like Tetris can hinder AI cyberattacks”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
     {
       "id": "TechCrunch AI-lwxf62",
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -254,91 +339,6 @@
         "开源"
       ],
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
-    },
-    {
-      "id": "TechCrunch AI--okngbi",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T18:49:39.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions. 这篇内容重点围绕“Gemini in Chrome can now automatically apply saved AI skills”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-    },
-    {
-      "id": "Google AI Blog--8jfuiq",
-      "title": "New updates to SynthID Detector",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "category": "研究与产品",
-      "region": "全球",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new. 这篇内容重点围绕“New updates to SynthID Detector”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "研究与产品"
-      ],
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-    },
-    {
-      "id": "Google AI Blog-lh9ygl",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "category": "研究与产品",
-      "region": "全球",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code.",
-      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "研究与产品"
-      ],
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
-    },
-    {
-      "id": "Google AI Blog-j7679i",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "category": "研究与产品",
-      "region": "全球",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details. 这篇内容重点围绕“Search Live adds new visual responses for your voice conversations.”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "研究与产品"
-      ],
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
-    },
-    {
-      "id": "TechCrunch AI--i8fmon",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T16:39:55.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download. 这篇内容重点围绕“Instinct brings its AI agent to Google Messages with RCS support”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "公司与产品",
-        "Agent"
-      ],
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-    },
-    {
-      "id": "Google AI Blog--6e0k7k",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "category": "研究与产品",
-      "region": "全球",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers. 这篇内容重点围绕“Our work with the Farm Bureau to support U.S. farmers”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
-      "keywords": [
-        "研究与产品"
-      ],
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
     }
   ]
 }
