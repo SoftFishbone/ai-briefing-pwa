@@ -1,6 +1,277 @@
 {
-  "updatedAt": "2026-12-16T11:28:16.372Z",
+  "updatedAt": "2026-12-17T05:18:39.344Z",
   "items": [
+    {
+      "id": "TechCrunch AI--g29181",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T04:53:24.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors. 这篇内容重点围绕“How Higgsfield built a fast-growing business around AI video”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+    },
+    {
+      "id": "TechCrunch AI-vn7bn0",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps. 这篇内容重点围绕“Meta’s Muse can now make images and videos, so brace for holiday AI slop”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "公司与产品",
+        "Agent"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+      "id": "TechCrunch AI--x0q4db",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T00:21:58.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices. 这篇内容重点围绕“Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "id": "TechCrunch AI--vk3907",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T22:01:11.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says. 这篇内容重点围绕“Google launches Titanium, its first dedicated frontier cyber model”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    },
+    {
+      "id": "TechCrunch AI--7kw439",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T20:48:54.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation. 这篇内容重点围绕“State AGs say they don’t need new laws to rein in frontier AI”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    },
+    {
+      "id": "TechCrunch AI--qpeb57",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T20:40:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement. 这篇内容重点围绕“The unfolding Jensen Huang scandal: a timeline”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+      "id": "TechCrunch AI--n5tl9e",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T20:38:07.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word. 这篇内容重点围绕“Muse arrives on Meta AI glasses in the US”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+    },
+    {
+      "id": "TechCrunch AI-62fcey",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T19:13:34.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion. 这篇内容重点围绕“Cyera, a cybersecurity startup focused on agent safety, raises $1B”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "公司与产品",
+        "Agent"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+      "id": "TechCrunch AI-7tu1h5",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings. 这篇内容重点围绕“Cognition acquires Zellic, its second cyber acquisition in as many months”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "公司与产品",
+        "Agent"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+    },
+    {
+      "id": "TechCrunch AI-vy3ruw",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T17:39:53.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search. 这篇内容重点围绕“Google will let schools switch off AI in Search after $1B FTC settlement”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+      "id": "Google AI Blog-r7z3xb",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "category": "研究与产品",
+      "region": "全球",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. 这篇内容重点围绕“Advancing frontier cyber defense with Gemini Titanium”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "研究与产品"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "id": "TechCrunch AI--bxp5q5",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T15:54:58.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools. 这篇内容重点围绕“Ramp’s valuation nearly doubles in 6 months with $3B raise”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+    },
+    {
+      "id": "TechCrunch AI--2tzk64",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T15:34:04.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year. 这篇内容重点围绕“Meta adds teen safety features, including 15-minute break reminders, after $18B settlement”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+    },
+    {
+      "id": "MIT Technology Review--mj9ohj",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-16T14:10:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "行业观察",
+        "Agent"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+    },
+    {
+      "id": "TechCrunch AI-nwnwfq",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+      "id": "MIT Technology Review--2vgwu",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history.",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "行业观察",
+        "Agent"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+    },
+    {
+      "id": "MIT Technology Review--dvaxcl",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+      "whyItMatters": "这条来自MIT Technology Review的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "行业观察"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+    },
+    {
+      "id": "MIT Technology Review-v4rrjx",
+      "title": "Making data security an advantage in the AI era",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact.",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "行业观察"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+    },
+    {
+      "id": "Hugging Face-d59m85",
+      "title": "Hugging Face Memo Series",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "category": "开源",
+      "region": "全球",
+      "summary": "这条资讯来自Hugging Face，主题是“Hugging Face Memo Series”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "它说明模型能力正在向更低成本、更容易部署的方向扩散。除了调用模型，还值得学习模型评测、量化、推理速度和部署环境，这些是把 Demo 做成产品时会遇到的实际问题。",
+      "keywords": [
+        "开源"
+      ],
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+    },
     {
       "id": "MIT Technology Review-h51g4l",
       "title": "Introducing AI @ Work",
@@ -31,6 +302,20 @@
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
     },
     {
+      "id": "Hugging Face-n5ep1m",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "category": "开源",
+      "region": "全球",
+      "summary": "这条资讯来自Hugging Face，主题是“tokenizers v1.0.0: Faster. Correct. Everywhere.”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "开源"
+      ],
+      "url": "https://huggingface.co/blog/tokenizers-v1-release"
+    },
+    {
       "id": "TechCrunch AI--e98lpi",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "source": "TechCrunch AI",
@@ -57,291 +342,6 @@
         "公司与产品"
       ],
       "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-    },
-    {
-      "id": "TechCrunch AI-eim8be",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T21:34:10.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model. 这篇内容重点围绕“Nvidia is latest to challenge Jev with its first open weight decision model”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-    },
-    {
-      "id": "TechCrunch AI--fwonl2",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T20:49:47.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session. 这篇内容重点围绕“A new kind of cyberattack is targeting coding agents”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "公司与产品",
-        "Agent"
-      ],
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
-    },
-    {
-      "id": "TechCrunch AI--hddtop",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T20:28:45.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator. 这篇内容重点围绕“Will a cuter robot get physical AI into homes faster?”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
-    },
-    {
-      "id": "TechCrunch AI--astc4f",
-      "title": "AI agents are running into a busywork problem",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T19:48:51.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done. 这篇内容重点围绕“AI agents are running into a busywork problem”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "公司与产品",
-        "Agent"
-      ],
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
-    },
-    {
-      "id": "Hugging Face-o6h3c1",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-15T18:00:53.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "开源"
-      ],
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-    },
-    {
-      "id": "Google AI Blog--kimoa",
-      "title": "A more helpful creative agent in Google Flow",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "category": "研究与产品",
-      "region": "全球",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace. 这篇内容重点围绕“A more helpful creative agent in Google Flow”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "研究与产品",
-        "Agent"
-      ],
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-    },
-    {
-      "id": "Google AI Blog-wx5dbh",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-15T17:30:00.000Z",
-      "category": "研究与产品",
-      "region": "全球",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation. 这篇内容重点围绕“How Gemini 4 is helping scientists accelerate their research”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "研究与产品"
-      ],
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-    },
-    {
-      "id": "Hugging Face-iwj5k4",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-15T15:47:52.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "开源"
-      ],
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-    },
-    {
-      "id": "Hugging Face--2dh1xk",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-15T15:13:08.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“Building Robust and Domain-Adapted Tabular Foundation Models”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "开源"
-      ],
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
-    },
-    {
-      "id": "TechCrunch AI--mlz3gj",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T15:11:14.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
-    },
-    {
-      "id": "Google AI Blog--o27m84",
-      "title": "How scientists really use AI, according to new data",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "category": "研究与产品",
-      "region": "全球",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions. 这篇内容重点围绕“How scientists really use AI, according to new data”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "研究与产品"
-      ],
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
-    },
-    {
-      "id": "Google AI Blog-wiwto4",
-      "title": "3 things we learned from 60 million AI interactions",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "category": "研究与产品",
-      "region": "全球",
-      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "研究与产品"
-      ],
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
-    },
-    {
-      "id": "TechCrunch AI--mrqey4",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate. 这篇内容重点围绕“Freebuff raises $15M as it bets ads can pay for free AI tools”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
-    },
-    {
-      "id": "MIT Technology Review--qd7sxm",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-15T13:10:00.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move.",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "行业观察",
-        "Agent"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
-    },
-    {
-      "id": "TechCrunch AI--ihin15",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T12:41:58.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues. 这篇内容重点围绕“UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "公司与产品",
-        "Agent"
-      ],
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
-    },
-    {
-      "id": "TechCrunch AI--vbplhy",
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T12:24:20.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you. 这篇内容重点围绕“Claude now lets you create widgets on iOS and Android”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
-    },
-    {
-      "id": "TechCrunch AI--9ytwyx",
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power. 这篇内容重点围绕“Neuralwatt says it can double inference capacity without new power plants — here’s how”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "它说明模型能力正在向更低成本、更容易部署的方向扩散。除了调用模型，还值得学习模型评测、量化、推理速度和部署环境，这些是把 Demo 做成产品时会遇到的实际问题。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
-    },
-    {
-      "id": "MIT Technology Review-6xywuc",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-15T08:24:23.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body.",
-      "whyItMatters": "这条来自MIT Technology Review的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "行业观察"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
-    },
-    {
-      "id": "TechCrunch AI--bi9rw2",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T00:46:47.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue. 这篇内容重点围绕“Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
-    },
-    {
-      "id": "Hugging Face-yfdq1f",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“Introducing Diffusers.js: local image, video and music generation in your browser”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "开源"
-      ],
-      "url": "https://huggingface.co/blog/diffusersjs"
     }
   ]
 }
