@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-19T04:37:33.314Z",
+  "updatedAt": "2026-12-20T04:25:51.979Z",
   "items": [
+    {
+      "id": "TechCrunch AI-v02eg3",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” 这篇内容重点围绕“FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
+    {
+      "id": "TechCrunch AI--ciugjc",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "这条资讯来自TechCrunch AI，主题是“Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
     {
       "id": "TechCrunch AI--90faad",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -311,34 +339,6 @@
         "开源"
       ],
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
-    },
-    {
-      "id": "TechCrunch AI-5m95xt",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T17:42:57.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China. 这篇内容重点围绕“Nvidia’s board told to testify publicly about chip smuggling next year”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
-    },
-    {
-      "id": "Google AI Blog--qynrwl",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "category": "研究与产品",
-      "region": "全球",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine. 这篇内容重点围绕“Introducing EmbeddingGemma for Biomedicine”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "研究与产品"
-      ],
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     }
   ]
 }
