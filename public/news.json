@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-20T04:25:51.979Z",
+  "updatedAt": "2026-12-21T04:52:15.443Z",
   "items": [
+    {
+      "id": "TechCrunch AI--8e6xow",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%. 这篇内容重点围绕“In India, astrology apps have overtaken dating apps, with a boost from AI”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+    },
+    {
+      "id": "TechCrunch AI--w2qmml",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20T21:48:42.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "这条资讯来自TechCrunch AI，主题是“‘Dune’ director says ‘there’s no AI in the film’”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+    },
+    {
+      "id": "TechCrunch AI-5jw7k7",
+      "title": "US Senate passes new chip export controls",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20T21:05:06.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "这条资讯来自TechCrunch AI，主题是“US Senate passes new chip export controls”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
+    {
+      "id": "TechCrunch AI-13693q",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20T17:26:34.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry. 这篇内容重点围绕“Timothée Chalamet closes SNL with a plea for AI guardrails”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
+    {
+      "id": "TechCrunch AI-dhxe3f",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20T16:10:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home. 这篇内容重点围绕“a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    },
     {
       "id": "TechCrunch AI-v02eg3",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -269,76 +339,6 @@
         "开源"
       ],
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
-    },
-    {
-      "id": "TechCrunch AI--267td3",
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T18:29:37.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier. 这篇内容重点围绕“Mistral takes aim at China’s open AI dominance with 2 new models”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-    },
-    {
-      "id": "TechCrunch AI--fgf2kg",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T18:09:35.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores. 这篇内容重点围绕“Lovable now lets you vibe-code native iOS and Android apps”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
-    },
-    {
-      "id": "TechCrunch AI--hy28e2",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T18:00:31.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "The same model powering Muse's voice interactions is now available to developers. 这篇内容重点围绕“Meta’s Muse wants to be the voice of your app”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
-    },
-    {
-      "id": "TechCrunch AI--ouokmm",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T18:00:08.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "这条资讯来自TechCrunch AI，主题是“Claude will now let you trigger tasks and write emails by voice”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
-    },
-    {
-      "id": "Hugging Face-lhc8d",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-17T17:52:43.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "开源"
-      ],
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
     }
   ]
 }
