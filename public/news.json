@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-24T05:34:24.381Z",
+  "updatedAt": "2026-12-25T05:21:12.222Z",
   "items": [
+    {
+      "id": "TechCrunch AI-mp847h",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital. 这篇内容重点围绕“In defense of OpenAI’s anti-capitalist poet AI agents”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "公司与产品",
+        "Agent"
+      ],
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    },
+    {
+      "id": "TechCrunch AI-f96lay",
+      "title": "Why tech made us feel insane this year",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-24T16:01:28.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. 这篇内容重点围绕“Why tech made us feel insane this year”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+    },
+    {
+      "id": "TechCrunch AI--1j7g4s",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things. 这篇内容重点围绕“Popular to-do app Things now works with ChatGPT and Claude”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "id": "MIT Technology Review-y0w614",
+      "title": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more.",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "行业观察",
+        "Agent"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    },
     {
       "id": "TechCrunch AI-val2b2",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -287,62 +345,6 @@
         "行业观察"
       ],
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
-    },
-    {
-      "id": "TechCrunch AI--erjqn2",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T18:13:37.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete. 这篇内容重点围绕“Another AI employee leaves Google over frontier pacing concerns”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
-    },
-    {
-      "id": "Hugging Face-m01a83",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-21T18:12:39.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自Hugging Face的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "开源"
-      ],
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-    },
-    {
-      "id": "TechCrunch AI--aon4v3",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T18:05:35.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test. 这篇内容重点围绕“OpenAI wants partners for GPT-Ada, a powerful unreleased AI model”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-    },
-    {
-      "id": "TechCrunch AI--7v0t0b",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T17:42:29.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models. 这篇内容重点围绕“Proton takes on Google Translate with a privacy-focused translation service”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
     }
   ]
 }
