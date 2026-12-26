@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-25T05:21:12.222Z",
+  "updatedAt": "2026-12-26T05:17:58.231Z",
   "items": [
+    {
+      "id": "TechCrunch AI--krlopi",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond. 这篇内容重点围绕“2026 was the year AI pace-quitting became a thing”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    },
     {
       "id": "TechCrunch AI-mp847h",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -331,20 +345,6 @@
         "公司与产品"
       ],
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-    },
-    {
-      "id": "MIT Technology Review-byd27j",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-21T19:26:41.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
-      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
-      "keywords": [
-        "行业观察"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
     }
   ]
 }
