@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-26T05:17:58.231Z",
+  "updatedAt": "2026-12-27T05:04:18.579Z",
   "items": [
+    {
+      "id": "TechCrunch AI-527qjg",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange. 这篇内容重点围绕“North Korean crypto hacks are reportedly powered by AI and social engineering”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+      "id": "TechCrunch AI--7jbo0v",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study. 这篇内容重点围绕“Study finds AI chatbots abandon safe medical advice when users push back”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
     {
       "id": "TechCrunch AI--krlopi",
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -317,34 +345,6 @@
         "公司与产品"
       ],
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-    },
-    {
-      "id": "TechCrunch AI--9swey6",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T20:14:47.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance. 这篇内容重点围绕“Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
-    },
-    {
-      "id": "TechCrunch AI--m33kb6",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T19:30:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "这条资讯来自TechCrunch AI，主题是“Anthropic releases new Sonnet and Opus models with enhanced 3D skills”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
     }
   ]
 }
