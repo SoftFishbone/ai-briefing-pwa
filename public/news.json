@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-27T05:04:18.579Z",
+  "updatedAt": "2026-12-28T05:37:21.762Z",
   "items": [
+    {
+      "id": "TechCrunch AI--206gij",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\" 这篇内容重点围绕“Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "id": "TechCrunch AI-8h0k2c",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety. 这篇内容重点围绕“Google says it’s adding guardrails to prevent Gemini from weakening cryptography”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "id": "TechCrunch AI-m5vf54",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region. 这篇内容重点围绕“Asia-Pacific ends 2026 on high cyber alert”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
     {
       "id": "TechCrunch AI-527qjg",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -303,48 +345,6 @@
         "行业观察"
       ],
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
-    },
-    {
-      "id": "MIT Technology Review-c99il8",
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation , crime , nature , engineering , kids , and impossible ideas . We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.",
-      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
-      "keywords": [
-        "行业观察"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
-    },
-    {
-      "id": "TechCrunch AI-fnw8fu",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T21:55:48.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making. 这篇内容重点围绕“Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
-    },
-    {
-      "id": "TechCrunch AI-e1g7c4",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T21:35:40.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly. 这篇内容重点围绕“OpenAI is loosening restrictions on its models for cybersecurity pros”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
     }
   ]
 }
