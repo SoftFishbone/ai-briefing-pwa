@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-28T05:37:21.762Z",
+  "updatedAt": "2026-12-29T06:37:20.859Z",
   "items": [
+    {
+      "id": "TechCrunch AI--d9o4xp",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats. 这篇内容重点围绕“AI’s gift to workers in 2027 could be more security holes to patch”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "id": "TechCrunch AI-yv3uqc",
+      "title": "Can a word-guessing game keep AI under control?",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. 这篇内容重点围绕“Can a word-guessing game keep AI under control?”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "id": "TechCrunch AI--w3a68j",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027. 这篇内容重点围绕“When OpenAI ships your roadmap: 5 lessons for AI founders in 2027”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "id": "Google AI Blog--6f7h7t",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "category": "研究与产品",
+      "region": "全球",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027. 这篇内容重点围绕“6 ways to stick to your 2027 resolutions with Search”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自Google AI Blog的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "研究与产品"
+      ],
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+      "id": "MIT Technology Review--vssjhm",
+      "title": "This invisible light could make indoor air safer",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called far-UVC, could continuously scrub pathogens from indoor air.",
+      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
+      "keywords": [
+        "行业观察"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+    },
+    {
+      "id": "MIT Technology Review--xz1tj0",
+      "title": "What’s next in space for 2027",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months.",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "行业观察"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+    },
     {
       "id": "TechCrunch AI--206gij",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -50,7 +134,7 @@
       "publishedAt": "2026-12-26T21:30:32.000Z",
       "category": "公司与产品",
       "region": "全球",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange. 这篇内容重点围绕“North Korean crypto hacks are reportedly powered by AI and social engineering”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange. 这篇内容重点围绕“North Korean crypto hacks are reportedly powered by AI and social engineering”展开，建议结合原文中的背景、数据和限制条件理解。",
       "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
       "keywords": [
         "公司与产品"
@@ -258,93 +342,6 @@
         "Agent"
       ],
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
-    },
-    {
-      "id": "TechCrunch AI-ypzwi1",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-22T16:41:50.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers. 这篇内容重点围绕“Cognition brings its AI coding agent Devin to iPhone and iPad”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "公司与产品",
-        "Agent"
-      ],
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
-    },
-    {
-      "id": "TechCrunch AI-blahk0",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-22T15:45:15.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family. 这篇内容重点围绕“Have your Muse talk to my Muse, and we’ll get something on the calendar”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "公司与产品",
-        "Agent"
-      ],
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-    },
-    {
-      "id": "TechCrunch AI--tltrvq",
-      "title": "Are we in the middle of the next crypto war?",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-22T15:00:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-    },
-    {
-      "id": "TechCrunch AI--li0xsi",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-22T13:33:18.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "这条资讯来自TechCrunch AI，主题是“Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
-    },
-    {
-      "id": "MIT Technology Review-5ar03u",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-22T13:10:00.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than wise.",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "行业观察",
-        "Agent"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
-    },
-    {
-      "id": "MIT Technology Review-ucb57w",
-      "title": "AI in science: 5 existential questions, answered",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "category": "行业观察",
-      "region": "全球",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before.",
-      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
-      "keywords": [
-        "行业观察"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
     }
   ]
 }
