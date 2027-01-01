@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-31T05:44:16.409Z",
+  "updatedAt": "2027-01-01T06:03:18.625Z",
   "items": [
+    {
+      "id": "TechCrunch AI--cvbiud",
+      "title": "AI is coming up with math that even experts find strange",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math. 这篇内容重点围绕“AI is coming up with math that even experts find strange”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "id": "TechCrunch AI-tu6ogy",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations. 这篇内容重点围绕“The AI graveyard: a running list of projects and startups that didn’t make it”展开，建议结合原文中的背景、数据和限制条件理解。",
+      "whyItMatters": "公司和资本的变化可以帮助判断 AI 产业的真实需求，而不只是看模型发布的热度。阅读时应关注收入来源、客户场景、技术壁垒和竞争对手，这些也是理解行业与准备面试的重要线索。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
     {
       "id": "TechCrunch AI-t0le5b",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -56,6 +84,21 @@
         "公司与产品"
       ],
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    },
+    {
+      "id": "Hugging Face--6ajyag",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "category": "开源",
+      "region": "全球",
+      "summary": "这条资讯来自Hugging Face，主题是“Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "开源",
+        "Agent"
+      ],
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
     },
     {
       "id": "TechCrunch AI--jjhatg",
@@ -295,48 +338,6 @@
         "公司与产品"
       ],
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-    },
-    {
-      "id": "TechCrunch AI-527qjg",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-26T21:30:32.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange. 这篇内容重点围绕“North Korean crypto hacks are reportedly powered by AI and social engineering”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-    },
-    {
-      "id": "TechCrunch AI--7jbo0v",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-26T18:25:12.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study. 这篇内容重点围绕“Study finds AI chatbots abandon safe medical advice when users push back”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-    },
-    {
-      "id": "TechCrunch AI--krlopi",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-25T23:25:29.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond. 这篇内容重点围绕“2026 was the year AI pace-quitting became a thing”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
     }
   ]
 }
