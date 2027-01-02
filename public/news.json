@@ -1,6 +1,35 @@
 {
-  "updatedAt": "2027-01-01T06:03:18.625Z",
+  "updatedAt": "2027-01-02T05:33:46.770Z",
   "items": [
+    {
+      "id": "TechCrunch AI-m11ez3",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "source": "TechCrunch AI",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "category": "公司与产品",
+      "region": "全球",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
+      "keywords": [
+        "公司与产品"
+      ],
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    },
+    {
+      "id": "MIT Technology Review-ddq06o",
+      "title": "Until breathing feels good",
+      "source": "MIT Technology Review",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "category": "行业观察",
+      "region": "全球",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit.",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "行业观察",
+        "Agent"
+      ],
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+    },
     {
       "id": "TechCrunch AI--cvbiud",
       "title": "AI is coming up with math that even experts find strange",
@@ -28,6 +57,21 @@
         "公司与产品"
       ],
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
+    {
+      "id": "Hugging Face--6ajyag",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "category": "开源",
+      "region": "全球",
+      "summary": "这条资讯来自Hugging Face，主题是“Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
+      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
+      "keywords": [
+        "开源",
+        "Agent"
+      ],
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
     },
     {
       "id": "TechCrunch AI-t0le5b",
@@ -84,21 +128,6 @@
         "公司与产品"
       ],
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-    },
-    {
-      "id": "Hugging Face--6ajyag",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "category": "开源",
-      "region": "全球",
-      "summary": "这条资讯来自Hugging Face，主题是“Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data”。目前公开摘要信息有限，下面的原文链接是判断细节、数据和适用范围的主要依据。",
-      "whyItMatters": "它反映出 AI 应用正在从单轮问答走向多步骤执行。对学生来说，值得重点理解任务拆解、工具调用、权限控制和结果验证，这些能力会直接影响 Agent 产品能否真正落地。",
-      "keywords": [
-        "开源",
-        "Agent"
-      ],
-      "url": "https://huggingface.co/blog/agentic-resource-discovery"
     },
     {
       "id": "TechCrunch AI--jjhatg",
@@ -310,34 +339,6 @@
         "公司与产品"
       ],
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-    },
-    {
-      "id": "TechCrunch AI-8h0k2c",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-27T19:32:22.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety. 这篇内容重点围绕“Google says it’s adding guardrails to prevent Gemini from weakening cryptography”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "AI 产品的竞争已经不只取决于模型效果，也取决于数据来源、隐私、版权和安全边界。提前理解这些限制，有助于你在课程项目和求职作品中做出更可信、可上线的设计。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    },
-    {
-      "id": "TechCrunch AI-m5vf54",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-27T17:00:00.000Z",
-      "category": "公司与产品",
-      "region": "全球",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region. 这篇内容重点围绕“Asia-Pacific ends 2026 on high cyber alert”展开，建议结合原文中的背景、数据和限制条件理解。",
-      "whyItMatters": "这条来自TechCrunch AI的更新值得放进行业脉络中观察：它可能影响模型能力、产品形态、开发工具或岗位技能。阅读原文时重点留意具体事实、适用边界和是否存在未经证实的推测。",
-      "keywords": [
-        "公司与产品"
-      ],
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
     }
   ]
 }
